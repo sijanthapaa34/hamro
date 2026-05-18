@@ -1,0 +1,40 @@
+# ── macOS ──
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── .NET / C# ──
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+project.lock.json
+*.swp
+*.*~
+nupkg/
+.vs/
+.idea/
+.fleet/
+
+# ── Node / Frontend ──
+node_modules/
+dist/
+.vite/
+.vite-temp/
+
+# ── Environment / Secrets ──
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+
+# ── Uploads (user content) ──
+backend-api/uploads/
+
+# ── Logs ──
+*.log
+npm-debug.log*
